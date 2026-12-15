@@ -45,11 +45,3 @@ security, and interfaces that feel good to use.
 ![Trophies](https://github-profile-trophy.vercel.app/?username=basak-works&theme=tokyonight&no-frame=true&margin-w=6)
 
 </div>
-
-## 🐍 Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/basak-works/basak-works/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/basak-works/basak-works/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/basak-works/basak-works/output/github-snake.svg" />
-</picture>
