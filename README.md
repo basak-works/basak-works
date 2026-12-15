@@ -1,20 +1,27 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+building+web+apps+%F0%9F%92%BB;BSc+Computer+Science+student+%F0%9F%8E%93;Python+%7C+Next.js+%7C+Tailwind+CSS;Clean+code%2C+user-first+design)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:2f81f7&height=180&section=header&text=basak-works&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20apps%20%C2%B7%20Developer%20tools%20%C2%B7%20Privacy-first%20software&descAlignY=58&descSize=16" alt="basak-works — web apps, developer tools, privacy-first software" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+building+web+apps+%F0%9F%92%BB;BSc+Computer+Science+student+%F0%9F%8E%93;Python+%7C+Next.js+%7C+TypeScript+%7C+Tailwind;Clean+code%2C+security%2C+user-first+design)](https://git.io/typing-svg)
+
+![Profile views](https://komarev.com/ghpvc/?username=basak-works&color=2f81f7&style=flat-square&label=Profile+views)
+[![Follow](https://img.shields.io/github/followers/basak-works?label=Follow&style=social)](https://github.com/basak-works?tab=followers)
 
 </div>
 
 ## 👋 About me
 
-I'm a **BSc Computer Science** student and developer from West Bengal, India,
-building modern web apps, developer tools, and small research projects. I care about clean code,
-security, and interfaces that feel good to use.
+I'm a **BSc Computer Science** student and software developer from West Bengal, India,
+building **modern web applications**, **developer tools**, and **automation** projects.
+My interests: **web development**, **application security**, **privacy-first software**,
+and clean, user-centred interface design.
 
 - 🔭 Currently building developer tools and private, privacy-first web apps
 - 🌱 Learning by shipping: small real projects, tested and documented
-- 🎯 Goal: tools that solve a real problem for real people
+- 🎯 Goal: open-source tools that solve a real problem for real people
+- 🤝 Open to collaborating on web apps, Python tooling, and security utilities
 
-## 🛠️ Tech I build with
+## 🛠️ Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -27,21 +34,33 @@ security, and interfaces that feel good to use.
 
 ## 📌 Featured projects
 
-| Project | What it does |
-|---|---|
-| [secretsweep](https://github.com/basak-works/secretsweep) | Local secret scanner for codebases — catches leaked keys before you push (Python, tested) |
-| [yt-live](https://github.com/basak-works/yt-live) | Loop-stream a portrait video to YouTube via GitHub Actions + FFmpeg |
+<div align="center">
+
+[![secretsweep](https://github-readme-stats.vercel.app/api/pin/?username=basak-works&repo=secretsweep&theme=tokyonight&hide_border=true)](https://github.com/basak-works/secretsweep)
+[![yt-live](https://github-readme-stats.vercel.app/api/pin/?username=basak-works&repo=yt-live&theme=tokyonight&hide_border=true)](https://github.com/basak-works/yt-live)
+
+</div>
+
+| Project | What it does | Keywords |
+|---|---|---|
+| 🔍 [secretsweep](https://github.com/basak-works/secretsweep) | Local secret scanner that catches leaked API keys and credentials before you push — zero dependencies, tested | Python · security · secret scanning · CLI · CI |
+| 📺 [yt-live](https://github.com/basak-works/yt-live) | Loop-stream a portrait video to YouTube Live with GitHub Actions + FFmpeg, no server needed | automation · GitHub Actions · FFmpeg · streaming |
+
+⭐ If a project helps you, a star helps other developers find it.
 
 ## 📊 GitHub stats
 
 <div align="center">
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=basak-works&show_icons=true&theme=tokyonight&hide_border=true)
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=basak-works&theme=tokyonight&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=basak-works&theme=tokyonight&hide_border=true)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=basak-works&layout=compact&theme=tokyonight&hide_border=true)
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=basak-works&theme=tokyo-night&hide_border=true)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=basak-works&theme=tokyonight&no-frame=true&margin-w=6)
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,100:0d1117&height=90&section=footer" alt="" width="100%" />
 
 </div>
