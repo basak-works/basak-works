@@ -48,6 +48,18 @@ and clean, user-centred interface design.
 
 ⭐ If a project helps you, a star helps other developers find it.
 
+## 🏅 Google Cloud Arcade & Skills
+
+- 🎮 Google Cloud Arcade (Dec 2026): **Simulator**, **Base Camp** and **Trail** games completed
+- 🤖 GEAR Active Member · Gemini Agent Ready badge
+- 🔗 [Google Skills public profile](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541)
+
+## 🤝 Connect & hire
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/rajesh-basak-7294653a5/)
+- 🛒 [Fiverr](https://www.fiverr.com/rajeshwebcraft) — web development, thumbnails, SEO content
+
+
 ## 📊 GitHub stats
 
 <div align="center">
