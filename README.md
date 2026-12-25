@@ -50,8 +50,8 @@ and clean, user-centred interface design.
 
 ## 🏅 Google Cloud Arcade & Skills
 
-- 🎮 Google Cloud Arcade (Dec 2026): **Simulator**, **Base Camp** and **Trail** games completed
-- 🤖 GEAR Active Member · Gemini Agent Ready badge
+- 🎮 Google Cloud Arcade (Dec 2026): **Simulator**, **Base Camp** and **Trail** games completed [![Google Arcade Simulator](https://img.shields.io/badge/Google_Arcade-Simulator-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541) [![Google Arcade Base Camp](https://img.shields.io/badge/Google_Arcade-Base_Camp-34A853?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541) [![Google Arcade Trail](https://img.shields.io/badge/Google_Arcade-Trail-FBBC04?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541)
+- 🤖 GEAR Active Member · Gemini Agent Ready badge [![GEAR Active Member](https://img.shields.io/badge/GEAR-Active_Member-EA4335?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541) [![Gemini Agent Ready](https://img.shields.io/badge/Gemini-Agent_Ready-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541)
 - 🔗 [Google Skills public profile](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541)
 
 ## 🤝 Connect & hire
