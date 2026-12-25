@@ -58,6 +58,8 @@ and clean, user-centred interface design.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/rajesh-basak-7294653a5/)
 - 🛒 [Fiverr](https://www.fiverr.com/rajeshwebcraft) — web development, thumbnails, SEO content
+-  [Freelancer](https://www.freelancer.com/u/rajeshbasakdev)
+-   [Blog](https://rajeshwebcraft.blogspot.com/)
 
 
 ## 📊 GitHub stats
