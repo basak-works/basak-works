@@ -78,3 +78,8 @@ and clean, user-centred interface design.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,100:0d1117&height=90&section=footer" alt="" width="100%" />
 
 </div>
+
+
+## 🏆 Certificates
+
+- 🎓 **CampusCrew Ambassador — Ranaghat College** (December 2026) · Ambassador ID: 121612 · [View certificate](https://ambassador.campuscrew.in/Certificate/rajesh-m3624dit2b) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7410552939955408896)
