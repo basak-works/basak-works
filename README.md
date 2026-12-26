@@ -83,3 +83,5 @@ and clean, user-centred interface design.
 ## 🏆 Certificates
 
 - 🎓 **CampusCrew Ambassador — Ranaghat College** (December 2026) · Ambassador ID: 121612 · [View certificate](https://ambassador.campuscrew.in/Certificate/rajesh-m3624dit2b) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7410552939955408896)
+
+- 🎓 **Claude 101 — Claude Academy (Anthropic)** (December 2026) · [View completion badge](https://academy.claude.com/badges/48d60ff1-9515-4dc8-9e37-fa46c6127a47) · [Verify credential](https://academy.claude.com/verify/92c24dc0f5ca523b15dcd4b8bf8c0505)
