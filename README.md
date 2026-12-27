@@ -54,6 +54,12 @@ and clean, user-centred interface design.
 - 🤖 GEAR Active Member · Gemini Agent Ready badge [![GEAR Active Member](https://img.shields.io/badge/GEAR-Active_Member-EA4335?style=for-the-badge&logo=google&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541) [![Gemini Agent Ready](https://img.shields.io/badge/Gemini-Agent_Ready-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541)
 <p align="center">   <a href="https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541/badges/30603554"><img src="https://cdn.qwiklabs.com/vIP2LEJo8dTcLn8%2BNDv8Bh%2F2n477wjkG6AZ%2F2av9DU4%3D" alt="Arcade Voyage: Serverless Functions and Smart APIs" width="180" /></a>   <a href="https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541/badges/30591180"><img src="https://cdn.qwiklabs.com/mq30zJuOvcjIJAo3yTh43p%2B7NtUabIAIT8PEawmIGw0%3D" alt="Arcade Trail: Speech AI and GKE Autopilot" width="180" /></a>   <a href="https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541/badges/30585684"><img src="https://cdn.qwiklabs.com/OpeJrsKROBd%2B9vPHHRaLrcuBeZySbjvr5PxD9SlgM00%3D" alt="Arcade Base Camp December 2026" width="180" /></a>   <a href="https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541/badges/30576105"><img src="https://cdn.qwiklabs.com/a5l7QwhpGpWfB0JwhoqaAX38vNaRHt4swpRkpGj7ue0%3D" alt="Arcade Simulator: Cloud Network Engineer" width="180" /></a> </p>  <p align="center"><a href="https://www.skills.google/public_profiles/42f58965-4521-4eea-9e20-4bdeeacf9541">🔗 Google Skills public profile</a></p>
 
+## ❄️ Winter of Code Social 2026
+
+<p align="center"><a href="https://woc.codesocial.tech/projects"><img src="./WOCS-badge.png" alt="Winter of Code Social 2026 Contributor" width="180"/></a></p>
+
+<p align="center"><a href="https://woc.codesocial.tech/projects">Winter of Code Social 2026 Contributor</a></p>
+
 ## 🤝 Connect & hire
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/rajesh-basak-7294653a5/)
