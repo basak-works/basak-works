@@ -23,6 +23,12 @@ I'm a **BSc Computer Science** student and software developer from West Bengal, 
 
 <p align="center"><strong>Certificate of Participation · Coding in Christmas · December 26-27, 2026</strong><br/>Organized by the Unstop Igniters Club SRM AP · <a href="https://unstop.com/certificate-preview/a5851afe-fc98-425e-afd2-c3fc96c6f5ff">Verify certificate on Unstop</a></p>
 
+### 🤖 Claude 101 — Course Completion Certificate
+
+<p align="center"><img src="./claude-101-certificate-1.jpg" alt="Claude 101 Course Completion Badge — Presented to Rajesh Basak, Claude Academy, Issued December 26, 2026" width="900" /></p>
+
+<p align="center"><strong>Claude 101 · Course Completion Badge · Issued December 26, 2026</strong><br/>Claude Academy (Anthropic) · <a href="https://academy.claude.com/badges/48d60ff1-9515-4dc8-9e37-fa46c6127a47">Verify badge on Claude Academy</a></p>
+
 ### 🎓 CampusCrew Ambassador — Ranaghat College
 
 <p align="center"><img src="./campuscrew-certificate.jpg" alt="CampusCrew Certificate of Ambassadorship — Rajesh Basak, CampusCrew Ambassador at Ranaghat College, December 2026, Ambassador ID 121612" width="760" /></p>
