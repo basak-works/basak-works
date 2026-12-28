@@ -54,6 +54,12 @@ I'm a **BSc Computer Science** student and software developer from West Bengal, 
 
 ### ✨ More milestones
 
+### 🤖 AI AGENT HACKATHON 2026 — Certificate of Participation
+
+<p align="center"><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/certificate-images/f5c6801b-8b92-49b7-9e23-dd6b9d610494.jpg" alt="AI AGENT HACKATHON 2026 Certificate of Participation — Rajesh Basak, Ranaghat College, Cosmicraft Labs, December 28, 2026" width="900" /></p>
+
+<p align="center"><strong>Certificate of Participation · AI AGENT HACKATHON 2026 · December 28, 2026</strong><br/>Organized by Cosmicraft Labs · <a href="https://unstop.com/certificate-preview/f5c6801b-8b92-49b7-9e23-dd6b9d610494">View certificate</a></p>
+
 <div align="center">
 
 [![Claude 101](https://img.shields.io/badge/Claude%20101-Claude%20Academy%20Completion-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://academy.claude.com/badges/48d60ff1-9515-4dc8-9e37-fa46c6127a47)
