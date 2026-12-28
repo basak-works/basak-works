@@ -17,6 +17,12 @@ I'm a **BSc Computer Science** student and software developer from West Bengal, 
 
 ## 🏆 Achievements & certificates
 
+### 🎄 Coding in Christmas — Certificate of Participation
+
+<p align="center"><img src="https://d8it4huxumps7.cloudfront.net/lambda-pdfs/certificate-images/a5851afe-fc98-425e-afd2-c3fc96c6f5ff.jpg" alt="Coding in Christmas Certificate of Participation — Rajesh Basak, Ranaghat College, Unstop Igniters Club SRM AP, December 26-27, 2026" width="900" /></p>
+
+<p align="center"><strong>Certificate of Participation · Coding in Christmas · December 26-27, 2026</strong><br/>Organized by the Unstop Igniters Club SRM AP · <a href="https://unstop.com/certificate-preview/a5851afe-fc98-425e-afd2-c3fc96c6f5ff">Verify certificate on Unstop</a></p>
+
 ### 🎓 CampusCrew Ambassador — Ranaghat College
 
 <p align="center"><img src="./campuscrew-certificate.jpg" alt="CampusCrew Certificate of Ambassadorship — Rajesh Basak, CampusCrew Ambassador at Ranaghat College, December 2026, Ambassador ID 121612" width="760" /></p>
