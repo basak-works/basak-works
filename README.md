@@ -82,6 +82,10 @@ I'm a **BSc Computer Science** student and software developer from West Bengal, 
 
 ## 📌 Featured projects & contributions
 
+[![blood-textstats](https://raw.githubusercontent.com/basak-works/blood-textstats/main/docs/banner.png)](https://github.com/basak-works/blood-textstats)
+
+🩸 **[blood-textstats](https://github.com/basak-works/blood-textstats)** — a tiny native text counter written in Blood (pre-alpha 0.0.26): lines, words, chars, bytes & longest line from a file or stdin. 7 tests, zero dependencies.
+
 | Project | What it does |
 |---|---|
 | 🪔 [pandal-rush](https://github.com/basak-works/pandal-rush) | Beat-synced Durga Puja festival game — JavaScript, HTML5 Canvas, Web Audio, accessibility |
